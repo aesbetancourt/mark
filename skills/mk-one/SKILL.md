@@ -1,9 +1,9 @@
 ---
-name: mark
+name: mk-one
 description: ES-001 project designations (Mk, Mod, Rev, X, P, ADR, CR, RFC, OBS, validation and release records). Use when a repo has a project-register.yaml, when adopting ES-001 in a new or existing repo, when choosing which designation a change needs, or when creating, naming or changing the status of a designation record.
 ---
 
-# Mark: ES-001 project designations
+# Mk One: ES-001 project designations
 
 ES-001 gives each engineering artefact a stable **designation** and a **record**.
 Three files are the source of truth. This skill gives the procedures and cites them.

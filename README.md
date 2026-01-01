@@ -1,4 +1,4 @@
-# mark
+# mk-one
 
 A designation system for engineering projects: how to name, number, and track design generations, experiments, prototypes, decisions, and releases.
 It follows British engineering conventions: `Mk II Mod 1`, `Rev C`, `X-04`, `P-02`.
@@ -18,9 +18,9 @@ SNT-001 Mk II Mod 1 — v2.4.0
 | [`standard/ES-001.md`](standard/ES-001.md) | The standard, Edition 1. Definitions, formats, decision rules, templates. |
 | [`standard/ES-001-conventions.md`](standard/ES-001-conventions.md) | Conventions C1–C28. They close the gaps in Edition 1: register and policy, folders, statuses, ID collisions, Git naming and gitflow, existing repositories. |
 | [`standard/ES-001-templates.md`](standard/ES-001-templates.md) | Templates for the register, each record type, and the repository files. They replace Appendix A. |
-| [`skills/mark/`](skills/mark/SKILL.md) | Agent skill that applies the system in any repository. |
+| [`skills/mk-one/`](skills/mk-one/SKILL.md) | Agent skill that applies the system in any repository. |
 
-`skills/mark/standard` is a symlink to `standard/`, so the skill and the docs share one copy.
+`skills/mk-one/standard` is a symlink to `standard/`, so the skill and the docs share one copy.
 
 ## Use the system
 
@@ -54,14 +54,14 @@ Every other setting has a default. Add a field only when the project needs a dif
 Link the skill folder into your agent's skills directory:
 
 ```sh
-ln -s ~/Dev/personal/tools/mark/skills/mark ~/.claude/skills/mark
+ln -s ~/Dev/personal/tools/mk-one/skills/mk-one ~/.claude/skills/mk-one
 ```
 
 The symlink keeps the skill current with this repository.
 To copy the skill into another repository instead, dereference the inner symlink:
 
 ```sh
-cp -RL ~/Dev/personal/tools/mark/skills/mark <repo>/.claude/skills/mark
+cp -RL ~/Dev/personal/tools/mk-one/skills/mk-one <repo>/.claude/skills/mk-one
 ```
 
 Then ask the agent to adopt ES-001 in the repository, or to create a record such as an experiment or an ADR.

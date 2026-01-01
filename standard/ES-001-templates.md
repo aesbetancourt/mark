@@ -606,7 +606,7 @@ Replace the path and the approver. Remove the ADR line if the project does not u
 This repository uses ES-001 designations. Register: `docs/project/project-register.yaml`.
 
 - Read the register before you name a record, a branch, a tag, or a release. Its `policy` block gives the repository's rules and the branching model.
-- Use the `mark` skill to create a record or to change a status.
+- Use the `mk-one` skill to create a record or to change a status.
 - ADRs are `docs/adr/adr-<NNN>-<slug>.md` with a `Status` field. Set a status instead of deleting a record.
 - An ID is permanent. Only <APPROVER> approves a status of `Approved` or `Accepted`.
 ```
